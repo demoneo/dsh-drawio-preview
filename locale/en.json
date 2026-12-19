@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "draw.io preview",
+    "description": "Renders .drawio files in the right sidebar instead of showing their XML source. Uses draw.io's official lightweight viewer-static.min.js in a sandboxed iframe, preserving native draw.io shapes. After startup the plugin prefetches that script during idle time so the first diagram opens faster. The diagram is handed to the viewer content from viewer.diagrams.net; that third-party script can read the full diagram and may make further network requests or load external resources. Loading the viewer requires network access to viewer.diagrams.net. The preview never modifies the file. Switch to plain text in the viewer menu to inspect XML or avoid handing a sensitive diagram to the online viewer. Invalid files show an explanation; slow loads show a retry after 20 seconds. The new-window viewer link only runs when clicked."
+  }
+}
